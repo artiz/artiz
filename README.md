@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/agent.svg" width="100%" alt="Artem Kustikov — how my AI agents work: channels and a dispatcher feed an LLM agent loop (plan, act, observe) that uses MCP servers (Gmail, GitHub, Teams), A2A peer agents, RAG on docling.rs, function tools, memory, human-in-the-loop approval and Langfuse observability"/>
 </p>
-<p align="center">Vienna, Austria · <a href="https://artiz.github.io/">CV</a> · <a href="https://www.linkedin.com/in/artem-kustikov-2635917/">LinkedIn</a></p>
+<p align="center">Vienna, Austria · <a href="https://artiz.github.io/">CV</a> · <a href="https://www.linkedin.com/in/artem-kustikov/">LinkedIn</a></p>
 <p align="center"><b>Freelance software architect &amp; AI engineer</b> · open to remote projects in the DACH region and the EU</p>
 
 ---
