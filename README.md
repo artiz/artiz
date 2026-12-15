@@ -3,6 +3,11 @@
 </p>
 <p align="center">Vienna, Austria · <a href="https://artiz.github.io/">CV</a> · <a href="https://www.linkedin.com/in/artem-kustikov/">LinkedIn</a></p>
 <p align="center"><b>Freelance software architect &amp; AI engineer</b> · open to remote projects in the DACH region and the EU</p>
+<p align="center">
+  <a href="https://artiz.github.io/az-creative-cv/" title="Drive: my interactive 3D CV">
+    <img src="assets/drive-cv.svg" width="100%" alt="Drive: my interactive 3D CV. An 80s neon night drive through my experience, projects and skills. Take the wheel."/>
+  </a>
+</p>
 
 ---
 
